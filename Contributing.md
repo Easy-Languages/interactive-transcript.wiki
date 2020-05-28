@@ -10,5 +10,5 @@ Any contribution is welcome - be it coding, testing, bug reports, ideas, feedbac
 
 ## General rules
 
-* Easy German won't be able to financially compensate you for your word – contribute only if it's fun or you just want to make the tool better
+* Easy German won't be able to financially compensate you for your work – contribute only if it's fun or you just want to make the tool better
 * don't expect prompt replies
