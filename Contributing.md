@@ -6,8 +6,9 @@ Any contribution is welcome - be it coding, testing, bug reports, ideas, feedbac
 
 ## Contributing code
 
-* it's a good idea to make sure that no-one else is already working on it, create an issue or comment on a related issue
 * look for issues marked as "good first issue" - these are relatively easy, so they can a good way to get familiar with the codebase
+* it's a good idea to make sure that no-one else is already working on it, create an issue or comment on a related issue
+* assign yourself to the issue you're working on
 
 ## General rules
 
