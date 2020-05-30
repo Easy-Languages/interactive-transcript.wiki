@@ -1,5 +1,10 @@
 Any contribution is welcome - be it coding, testing, bug reports, ideas, feedback or anything else.
 
+## Contact
+
+* [Slack](https://join.slack.com/t/egpp/shared_invite/zt-eh0pmft3-6ibZ09iYGxD1B47DnaAqpA)
+* [Issues section](https://github.com/EasyGerman/interactive-transcript/issues)
+
 ## Reporting bugs or feature requests
 
 * check the [Issues section](https://github.com/EasyGerman/interactive-transcript/issues) to see whether it already exists, if not, feel free to add it
